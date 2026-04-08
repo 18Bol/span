@@ -1,0 +1,155 @@
+@import url("https://fonts.googleapis.com/css2?family=Puritan:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Puritan", sans-serif;
+}
+
+header {
+  padding: 1rem 15rem;
+  background-color: black;
+  color: white;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.details {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  list-style: none;
+  font-size: 10px;
+}
+
+.details-img {
+  width: 15rem;
+}
+
+.details-2 {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 2rem;
+  font-size: 10px;
+}
+
+.nav-input-details {
+  display: flex;
+  align-items: center;
+  border: 1px solid black;
+  padding: 1rem;
+  margin-top: 1rem;
+  background-color: white;
+}
+
+.nav-input {
+  width: 100%;
+  outline: none;
+  border: none;
+  margin: 0 1rem;
+}
+.fa-magnifying-glass {
+  color: black;
+}
+.info {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 1rem;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial;
+}
+
+.section-1-p {
+  text-align: center;
+}
+
+.section-1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff7ed;
+  gap: 15rem;
+  padding: 1rem 0;
+}
+
+.section-2 {
+  background-image: url("../assets/images/image.png");
+  height: 90vh;
+  background-size: cover;
+  background-position: top;
+  display: flex;
+  justify-content: end;
+}
+
+.section-2-inner {
+  color: white;
+  width: 60%;
+  padding: 3rem;
+}
+.inner-h1 {
+  font-size: 5rem;
+}
+.inner-div {
+  display: flex;
+  gap: 3rem;
+  margin-top: 2rem;
+  align-items: center;
+}
+.inner-div-button {
+  border: 1px solid gray;
+  background-color: black;
+  color: white;
+  padding: 2rem;
+  font-size: 20px;
+  flex:1
+  /* order: 2; */
+}
+.inner-div-p {
+  font-size: 25px;
+  width: 27rem;
+  flex:1
+  /* order: 1; */
+}
+.inner-div-p a {
+  color: white;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+  color: white;
+  gap: 2rem;
+}
+
+.items {
+  /* width: 200px; */
+  height: 200px;
+  background-color: skyblue;
+}
+
+.item1 {
+  /* flex-basis: 400px;
+  flex-grow: 1;
+  flex-shrink: 1; */
+  flex: 1 ;
+}
+.item2 {
+  /* flex-basis: 400px;
+  flex-grow: 1;
+  flex-shrink: 1; */
+  flex: 1 ;
+}
+.item3 {
+  /* flex-basis: 400px;
+  flex-grow: 1;
+  flex-shrink: 1; */
+  flex: 1 ;
+}

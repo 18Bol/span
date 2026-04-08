@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    /* border: 1px solid red; */
+    padding-top: 2rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    /* gap: 6rem; */
+    justify-content: space-around;
+    size: 14px;  
+    /* border: 1px solid green;  */
+}
+
+.space-bar{
+    background-color: #DDDDDD;
+    width: 30rem;
+    border-radius: 0.4rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-left: 0.2rem;
+    padding-right: 0.2rem;
+
+}
+
+.button-1{
+    background-color: black;
+    color: white;
+    padding: 0.3rem;
+    border-radius: 0.5rem;
+}
+
+.button-2{
+    background-color: transparent;
+    border-radius: 3rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-right: 0.7rem;
+    padding-left: 0.7rem;
+}
+
+.item-text{
+    gap: 2rem;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 4rem;
+    height: 30vh;
+    
+}
+
+.item-text h1{
+    display: flex;
+    /* margin-top: 6rem; */
+    align-items: center;
+    font-size: 4rem;
+}
+
+.item-text h4 .small{
+    border-radius: 1rem;
+    width: 30px;
+}
+
+.text-1{
+    border: 1px solid black;
+    border-radius: 0.5rem;
+    padding-top: 0.2rem;
+    padding-bottom: 0.2rem;
+    padding-left: 0.2rem;
+    padding-right: 0.2rem;
+}
+
+.item-text h1{
+    /* margin-top: 2rem; */
+
+}
+
+
+.image-hero{
+    /* border: 2px solid red; */
+    width: auto;
+}
+
+.image-h{
+    /* border: 2px solid red; */
+    width: fit-content;
+    width: 193vh;
+}
+
+.box-text{
+    position: relative;
+    margin-top: 2rem;
+    height: 40vh;
+     text-align: center;   
+}
+
+.box-text h4{
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.box-text h3{
+    font-size: 8rem;
+}
+
+.box-text p{
+    margin-top: 3rem;
+    font-size: 1.3rem;
+}
+
+.flim-box{
+    /* border: 1px solid blue; */
+    display: flex;
+    justify-content: space-around;
+}
+
+.flim-11{
+    width: 30rem;
+    border-radius: 3rem;
+}
+
+.flim-1 p{
+    font-size: 2rem;
+    
+}
+
+.flim-22{
+    width: 30rem;
+    border-radius: 3rem;
+}
+
+.flim-2 p{
+    font-size: 2rem;
+}
+
+.flim-33{
+    width: 30rem;
+    border-radius: 3rem;
+}
+
+.flim-3 p{
+    font-size: 2rem;
+}
+
+.text-flid{
+    border: 3px solid greenyellow;
+    display: flex;
+    text-align: center;
+    height: 20vh;
+}
+
+.flid-1 span h4{
+    padding-left: 5rem;
+    display: flex;
+    justify-content: center;
+}
+
+.section1-text{
+    height: 30vh;
+    text-align: left;
+}
+
+.section1-text h3{
+    padding-left: 3rem;
+    margin-top: 5rem;
+    font-size: 2rem;
+}
+
+.section1-text p{
+    padding-left: 3rem;
+    margin-top: 1.5rem;
+}
+
+.section-2{
+    flex-wrap: wrap;
+    border: 1px solid blue;
+    justify-content: space-around;
+    display: flex;
+}
+
+.flim-one{
+    width: 30rem;
+    border-radius: 3rem;
+}
+
+.img-hero1{
+    font-size: 1.5rem;
+
+}
+
+.section-3text{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    height: 10vh;
+    margin-top: 3rem;
+}
+
+.head-banner{
+    width: auto;
+    display: flex;
+    border: 2px solid green;
+}
+
+.banner-00{
+    border: 2px solid red;
+}
+
+.banner-text{
+    padding: 2rem;
+    width: 26rem;
+}
+
+.head-banner span{
+    display: flex;
+    justify-content: space-around;
+    border: 1px solid red;
+}
+
+.soccer{
+    display: flex;
+}
+
+
+
+
+
+
+
